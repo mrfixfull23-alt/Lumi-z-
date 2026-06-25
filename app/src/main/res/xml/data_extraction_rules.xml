@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <domain-config>
+        <domain name="sharedpref">
+            <path name="." />
+        </domain>
+        <domain name="database">
+            <path name="." />
+        </domain>
+        <domain name="file">
+            <path name="." />
+        </domain>
+    </domain-config>
+</data-extraction-rules>
